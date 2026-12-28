@@ -1,0 +1,6 @@
+demo api keys for project1:
+
+Johndoe keys:
+1) dk_live_LD6-EMA4FBwCmQLxwUWKVdgO-cCo5Eomm3FrhMvO0W0 -> revoked
+2) dk_live_9bkhOY-2FS-zpQWCcreMJ1NuDlSQv3FB93GJOHGOf_c
+3) dk_live_VNSurQ01kxFnSJKG0kp6thyeV9KVyTR8lMHUFRrWC5s

@@ -1,0 +1,28 @@
+[project]
+name = "api-management"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Harshit Nama", email = "harshitnama458@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "alembic>=1.20.1",
+    "asyncpg>=0.32.0",
+    "bcrypt>=5.1.0",
+    "fastapi>=0.168.4",
+    "pydantic-settings>=2.16.4",
+    "pyjwt>=2.15.1",
+    "redis>=8.2.1",
+    "uvicorn>=0.58.0",
+    "pydantic[email]>=2.13.5",
+    "sqlalchemy[asyncio]>=2.1.10",
+]
+
+[project.scripts]
+api-management = "api_management:main"
+
+[build-system]
+requires = ["uv_build>=0.13.8,<0.14.0"]
+build-backend = "uv_build"
